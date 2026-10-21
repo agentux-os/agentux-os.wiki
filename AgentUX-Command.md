@@ -42,7 +42,7 @@ Every Command server has its own **instance id**. Nodes join one server with a t
 
 ## Running a Command server
 
-On a machine with the [[Command Server profile|Profiles]]: write `/etc/agentux/command/config.env` (database password, public address — start from `command.env.example` in agentux-command), turn it on (`sudo AGENTUX_COMMAND_IMAGE=… agentux profile apply command`), and give it a DNS name with TLS. Set `AGENTUX_COMMAND_PUBLIC_URL` to the address nodes use. The server's API is described in the [agentux-command README](https://github.com/agentux-os/agentux-command#readme).
+On a machine with the [[Command Server profile|Profiles]]: write `/var/lib/agentux/command/command.env` (database password, public address — start from `command.env.example` in agentux-command), turn it on (`sudo AGENTUX_COMMAND_IMAGE=… agentux profile apply command`), and give it a DNS name with TLS. Set `AGENTUX_COMMAND_PUBLIC_URL` to the address nodes use. The server's API is described in the [agentux-command README](https://github.com/agentux-os/agentux-command#readme).
 
 ## The Command console
 
