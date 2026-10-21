@@ -44,4 +44,16 @@ This wiki explains how to install it, what each part does and how to use it day 
 
 Pages say which release a feature arrived in. AgentUX Command, node enrollment and provisioning arrive with **AgentUX 0.6.6** (agentux-core 0.4.9, agentux-desktop 0.5.10); everything else is in **0.6.5**.
 
+## For contributors
+
+Each component has its own wiki, on how it is built and how to change it:
+
+| Wiki | What it covers |
+|---|---|
+| [agentux-core](https://github.com/agentux-os/agentux-core/wiki) | agentuxd, `aux`, pipelines, harnesses, the node gateway, provisioning |
+| [agentux-desktop](https://github.com/agentux-os/agentux-desktop/wiki) | The cockpit, the welcome wizard, `agentux-setup`, the COSMIC and Plasma bundles |
+| [agentux-command](https://github.com/agentux-os/agentux-command/wiki) | The Command server: API, enrollment, node commands, deployment |
+| [agentux-protocol](https://github.com/agentux-os/agentux-protocol/wiki) | AUXP: messages, errors, node policy, what is implemented |
+| [agentux-apps](https://github.com/agentux-os/agentux-apps/wiki) | The Command console and AgentUX Office |
+
 Elsewhere: [agentuxos.org](https://agentuxos.org) for downloads, [`latest.json`](https://download.agentuxos.org/latest.json) for the current release.
