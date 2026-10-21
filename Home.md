@@ -1,10 +1,47 @@
-Welcome to the agentux-os wiki!
+AgentUX is a Linux distribution where coding agents from different vendors (Claude Code, Codex, OpenCode, Antigravity) work as one team, with you in charge. It is built on Fedora Atomic, comes with KDE Plasma or COSMIC, and adds a local orchestration engine (**agentuxd**), a desktop **cockpit** to follow and steer the agents, and, for teams, **AgentUX Command** to run many machines from one place.
 
-AgentUX is a Fedora Atomic distribution for developers who use coding agents from several vendors. This repository builds its images and ISOs.
+This wiki explains how to install it, what each part does and how to use it day to day. The [project overview](https://github.com/agentux-os/agentux) has the design records; each repository's `docs/` has the technical reference.
 
-- [[Screenshots]]: AgentUX v0.6.0 on KDE Plasma and COSMIC, from the release tests.
+## Start here
 
-Elsewhere:
+| | |
+|---|---|
+| [[Installing AgentUX\|Installing-AgentUX]] | ISOs, hardware and virtual machines, live session vs installer |
+| [[Profiles]] | What this machine is for: Workstation, Agent Node, Command Server, Executive, Complete, Custom |
+| [[Welcome Wizard\|Welcome-Wizard]] | The first-login setup, step by step |
+| [[The Cockpit\|The-Cockpit]] | Runs, approvals, the agent bus, terminal mode, starting a run |
 
-- [agentuxos.org](https://agentuxos.org): download the ISOs.
-- [agentux](https://github.com/agentux-os/agentux): the project overview, getting started, and decision records.
+## Agents
+
+| | |
+|---|---|
+| [[Agent CLIs and Sign-in\|Agent-CLIs-and-Sign-in]] | Which agents AgentUX runs, signing in, API keys, the Agents view |
+| [[Agent Preferences\|Agent-Preferences]] | Which agent plays which role, models, fallbacks |
+| [[Usage Limits and Stalled Agents\|Usage-Limits-and-Stalled-Agents]] | What happens when an agent runs out or stops responding |
+| [[Settings]] | Everything you can set in the cockpit |
+
+## Many machines
+
+| | |
+|---|---|
+| [[AgentUX Command\|AgentUX-Command]] | The control plane: how nodes and Command fit together |
+| [[Enrolling Nodes\|Enrolling-Nodes]] | Joining a machine to a Command server, safely |
+| [[Node Policy\|Node-Policy]] | What Command may do on each machine |
+| [[Provisioning Virtual Machines\|Provisioning-Virtual-Machines]] | Fleets of VMs that come up already configured |
+| [[Headless Nodes\|Headless-Nodes]] | Servers without a desktop |
+
+## The system
+
+| | |
+|---|---|
+| [[Updates and Rollback\|Updates-and-Rollback]] | Release channels, upgrading, going back |
+| [[The Atomic System\|The-Atomic-System]] | Why AgentUX is image-based, `/var/home`, installing software |
+| [[aux Command Reference\|aux-Command-Reference]] | The `aux` command line |
+| [[Troubleshooting]] | Known problems and fixes |
+| [[Screenshots]] | AgentUX on Plasma and COSMIC |
+
+## Versions
+
+Pages say which release a feature arrived in. AgentUX Command, node enrollment and provisioning arrive with **AgentUX 0.6.6** (agentux-core 0.4.9, agentux-desktop 0.5.10); everything else is in **0.6.5**.
+
+Elsewhere: [agentuxos.org](https://agentuxos.org) for downloads, [`latest.json`](https://download.agentuxos.org/latest.json) for the current release.
