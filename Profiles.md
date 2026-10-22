@@ -27,7 +27,7 @@ Runs coding agents without a desktop. Work arrives from AgentUX Command, or from
 Coordinates an organization's nodes and workstations: missions, approvals, policies, costs and health in one place. It runs no agents itself.
 
 - **For:** one server per organization or team, reachable by its nodes.
-- **Runs here:** AgentUX Command and its services (PostgreSQL, Temporal, NATS, object storage) as containers. They stay off until configured, so nothing listens by accident.
+- **Runs here:** AgentUX Command and its services (PostgreSQL, NATS, object storage) as containers. They stay off until configured, so nothing listens by accident.
 - **With other machines:** nodes join it with enrollment tokens it issues; operators send them work from here or from the Office view.
 - **Setup that follows:** what to configure, in order (configuration, image, DNS name and TLS, node tokens).
 
